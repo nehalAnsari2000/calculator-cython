@@ -1,5 +1,4 @@
 # Cython generated files
-*.c
 *.html
 *.pyd
 *.so
