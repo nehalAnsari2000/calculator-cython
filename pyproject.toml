@@ -1,3 +1,8 @@
+# pyproject.toml
 [build-system]
-requires = ["setuptools>=65", "wheel", "cython"]
+requires = [
+    "setuptools>=64.0.0",
+    "wheel",
+    "cython",  # <-- This is the key! Declares build dependency here.
+]
 build-backend = "setuptools.build_meta"

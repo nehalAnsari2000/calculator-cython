@@ -1,0 +1,31 @@
+# Cython generated files
+*.c
+*.html
+*.pyd
+*.so
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Compiled Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+env/
+my_venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
