@@ -7,12 +7,12 @@ A high-performance calculator library implemented in Cython for fast mathematica
 
 ### Method 1: Install from GitHub (Recommended)
 ```bash
-pip install git+https://github.com/nehalAnsari2000/calculator-cython
+pip install git+https://github.com/nehal-ansari/calculator-cython
 ```
 
 ### Method 2: Clone and Install
 ```bash
-git clone https://github.com/nehalAnsari2000/calculator-cython
+git clone https://github.com/nehal-ansari/calculator-cython
 cd cython-calculator
 pip install .
 ```
@@ -62,7 +62,7 @@ print(result)             # Output: 20.0
 pip install --upgrade pip
 
 # Try with --force-reinstall
-pip install --force-reinstall git+https://github.com/nehalAnsari2000/calculator-cython
+pip install --force-reinstall git+https://github.com/nehal-ansari/calculator-cython
 ```
 
 ### If import fails:
@@ -72,14 +72,14 @@ pip list | grep cython-calculator
 
 # Reinstall if needed
 pip uninstall cython-calculator
-pip install git+https://github.com/nehalAnsari2000/calculator-cython
+pip install git+https://github.com/nehal-ansari/calculator-cython
 ```
 
 ## 🛠 Development
 
 To build from source:
 ```bash
-git clone https://github.com/nehalAnsari2000/calculator-cython
+git clone https://github.com/nehal-ansari/calculator-cython
 cd cython-calculator
 pip install -e .
 ```
